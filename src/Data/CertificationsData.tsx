@@ -11,27 +11,27 @@ import datacampfile from "../Assets/Credentials/Certificates/Data Analyst Associ
 const certificationsData = {
     en: [
         {
-            title: "Power BI Data Analyst Associate",
+            title: "Power BI Data Analyst Associate (PL-300)",
             issuer: "Microsoft",
-            date: "JUNE 2025",
+            date: "May 2025",
             badgeImage: pl300,
             credentialUrl: "https://learn.microsoft.com/api/credentials/share/en-us/shareefhuzaifa-7261/DDE2E627E5550ED6?sharingId=1907D5D7D8025816",
             credentialFile: pl300file,
             code: "DDE2E627E5550ED6"
         },
         {
-            title: "Data Analytics Professional",
+            title: "IBM Data Analyst",
             issuer: "IBM",
-            date: "APR 2025",
+            date: "Apr 2025",
             badgeImage: ibm,
             credentialUrl: "https://coursera.org/verify/professional-cert/IDLIMBH9TTZ6",
             credentialFile: ibmfile,
             code: ""
         },
         {
-            title: "Associate Data Analyst in Python",
+            title: "Associate Data Analyst",
             issuer: "DataCamp",
-            date: "APR 2025",
+            date: "Apr 2025",
             badgeImage: datacamp,
             credentialUrl: "https://www.datacamp.com/certificate/DAA0011169004702",
             credentialFile: datacampfile,
@@ -40,18 +40,18 @@ const certificationsData = {
     ],
     ar: [
         {
-            title: "محلل بيانات Power BI",
+            title: "محلل بيانات مشارك في Power BI (PL-300)",
             issuer: "Microsoft",
-            date: "يونيو 2025",
+            date: "مايو 2025",
             badgeImage: pl300,
             credentialUrl: "https://learn.microsoft.com/api/credentials/share/en-us/shareefhuzaifa-7261/DDE2E627E5550ED6?sharingId=1907D5D7D8025816",
             credentialFile: pl300file,
             code: "DDE2E627E5550ED6"
         },
         {
-            title: "محلل بيانات احترافي",
+            title: "محلل بيانات من IBM",
             issuer: "IBM",
-            date: "ابريل 2025",
+            date: "أبريل 2025",
             badgeImage: ibm,
             credentialUrl: "https://coursera.org/verify/professional-cert/IDLIMBH9TTZ6",
             credentialFile: ibmfile,
@@ -60,7 +60,7 @@ const certificationsData = {
         {
             title: "محلل بيانات مشارك",
             issuer: "DataCamp",
-            date: "ابريل 2025",
+            date: "أبريل 2025",
             badgeImage: datacamp,
             credentialUrl: "https://www.datacamp.com/certificate/DAA0011169004702",
             credentialFile: datacampfile,

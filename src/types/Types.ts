@@ -14,34 +14,4 @@ export interface Project {
     completionDate: string;
     githubUrl?: string;
     projectUrl?: string;
-    projectFile?: string;
-} 
-
-export type ImageTechnology = {
-    name: string;
-    image: string;
-};
-
-export type IconTechnology = {
-    name: string;
-    icon: JSX.Element;
-};
-
-export type Technology = ImageTechnology | IconTechnology;
-
-export type SkillCategory = {
-    title: string;
-    icon: JSX.Element;
-    description: string;
-    technologies: Technology[];
-};
-
-export type ProfessionalSkills = {
-    title: string;
-    icon: JSX.Element;
-    description: string;
-    technologies: IconTechnology[];
-};
-
-
-
+}

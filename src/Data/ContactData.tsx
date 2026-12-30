@@ -2,15 +2,15 @@ import { useLanguage } from "../Context/LanguageContext";
 
 const contactData = {
     en: {
-        title: "Contact Me",
-        subtitle: "Let's Work Together",
+        title: "Contact me",
+        subtitle: "Let’s work together",
         name: "Name",
         email: "Email",
         subject: "Subject",
         message: "Message",
-        sendMessage: "Send Message",
-        sending: "Sending...",
-        connectWithMe: "Connect With Me",
+        sendMessage: "Send message",
+        sending: "Sending…",
+        connectWithMe: "Find me online",
         contactInfo: [
             {
                 title: "Email",
@@ -19,26 +19,26 @@ const contactData = {
             },
             {
                 title: "Phone",
-                value: "+966 582635947",
+                value: "+966 582 635 947",
                 link: "tel:+966582635947"
             },
             {
                 title: "Location",
                 value: "Riyadh, Saudi Arabia",
-                link: "https://maps.google.com"
+                link: "https://www.google.com/maps/search/?api=1&query=Riyadh%2C%20Saudi%20Arabia"
             }
         ]
     },
     ar: {
         title: "تواصل معي",
-        subtitle: "دعنا نعمل معاً",
+        subtitle: "لنعمل معًا",
         name: "الاسم",
         email: "البريد الإلكتروني",
         subject: "الموضوع",
         message: "الرسالة",
         sendMessage: "إرسال الرسالة",
-        sending: "جاري الإرسال...",
-        connectWithMe: "تواصل معي",
+        sending: "جارٍ الإرسال…",
+        connectWithMe: "حساباتي",
         contactInfo: [
             {
                 title: "البريد الإلكتروني",
@@ -47,13 +47,13 @@ const contactData = {
             },
             {
                 title: "الهاتف",
-                value: "966582635947+",
+                value: "+966 582 635 947",
                 link: "tel:+966582635947"
             },
             {
                 title: "الموقع",
                 value: "الرياض، المملكة العربية السعودية",
-                link: "https://maps.google.com"
+                link: "https://www.google.com/maps/search/?api=1&query=Riyadh%2C%20Saudi%20Arabia"
             }
         ]
     }
@@ -62,4 +62,4 @@ const contactData = {
 export const useContactData = () => {
     const { language } = useLanguage();
     return contactData[language];
-}; 
+};

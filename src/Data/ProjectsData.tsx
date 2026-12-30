@@ -152,8 +152,8 @@ const projectsData = {
             {
                 id: "1",
                 title: "Global Electronics Sales Performance",
-                description: "An advanced Power BI dashboard providing executive-level business insights for a global electronics retailer, transforming raw data into actionable intelligence.",
-                longDescription: "This Power BI project delivers comprehensive business analytics for a global electronics retailer. It features a multi-page interactive dashboard with dynamic KPI switching, multi-table data modeling, and advanced visualizations. The project includes four main sections: Overview, Sales Performance, Customer Demographics, and Store Performance, each providing deep insights into different aspects of the business.",
+                description: "An electronics retailer sold nearly 198,000 units. Which products brought in the most revenue?",
+                longDescription: "I built a Power BI model that connects sales to products, stores and customers. The report lets a retail manager trace a change in sales back to a category, compare stores and check how quickly orders moved through fulfillment.",
                 image: globalElectronicsWallpaper,
                 screenshots: [
                     globalElectronicsSc1,
@@ -167,18 +167,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX","Power Query","Data Modeling"],
                 features: [
-                    "Multi-page interactive dashboard with dynamic KPI switching",
-                    "Advanced multi-table data modeling with relationships",
-                    "Customer segmentation and lifetime value analysis",
-                    "Store performance analysis with size vs revenue metrics",
-                    "Order and delivery insights with trend analysis",
-                    "Bookmark-based navigation for smooth transitions"
+                    "Eight measures on the overview, including order value and customer lifetime value",
+                    "Store size compared with revenue",
+                    "Order details and processing times by country"
                 ],
                 impact: [
-                    "Identified high revenue product categories for targeted marketing",
-                    "Optimized store operations by revealing efficiency metrics",
-                    "Improved customer retention strategies using CLV analysis",
-                    "Enhanced delivery operations through trend analysis"
+                    "Computers accounted for 34.62% of $55.76M in sales, followed by home appliances at 19.36%.",
+                    "Order volume peaked in 2019 as average processing time continued to fall."
                 ],
                 completionDate: "March 2025",
                 githubUrl: "https://github.com/shareef99997/Global-Electronics-Retail-PowerBI",
@@ -187,8 +182,8 @@ const projectsData = {
             {
                 id: "2",
                 title: "Atlas Labs HR Analytics",
-                description: "An advanced Power BI dashboard providing strategic HR insights for Atlas Labs, transforming employee data into actionable workforce intelligence.",
-                longDescription: "This Power BI project delivers comprehensive HR analytics for Atlas Labs. It features a multi-page interactive dashboard with advanced data modeling and DAX measures, providing insights into employee attrition, performance, and demographics. The project includes four main sections: Overview, Demographics, Performance Tracker, and Attrition Analysis, each offering deep insights into different aspects of workforce management.",
+                description: "A closer look at employee turnover across 1,470 records, from overtime to years on the job.",
+                longDescription: "I linked employee records with performance reviews in Power BI. The report pairs attrition rates with team sizes and lets HR explore where departures clustered by job role, travel frequency and tenure.",
                 image: atlasLabWallpaper,
                 screenshots: [
                     atlasLabSc1,
@@ -201,18 +196,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "Data Modeling"],
                 features: [
-                    "Multi-page interactive HR dashboard with dynamic navigation",
-                    "Advanced star schema data modeling",
-                    "Individual performance tracking with satisfaction timeline",
-                    "Attrition analysis with multiple segmentation options",
-                    "Dual-axis and combo visuals for complex metrics",
-                    "Time-based trend analysis for performance metrics"
+                    "DAX measures for active employees and attrition",
+                    "Hiring trends by year and department",
+                    "Individual review histories and satisfaction scores"
                 ],
                 impact: [
-                    "Identified key drivers of employee attrition",
-                    "Provided insights into workforce demographics",
-                    "Enabled tracking of employee performance trends",
-                    "Highlighted areas for diversity improvement"
+                    "The dataset recorded 237 departures, an attrition rate of 16.1%.",
+                    "Employees working overtime had roughly three times the attrition rate of those who did not."
                 ],
                 completionDate: "April 2025",
                 githubUrl: "https://github.com/shareef99997/Atlas-Lab-HR-Project",
@@ -221,8 +211,8 @@ const projectsData = {
             {
                 id: "3",
                 title: "Motor Insurance Claims Analysis",
-                description: "A comprehensive Power BI dashboard analyzing US motor insurance claims, providing insights into fraud detection, vehicle risk, and customer behavior.",
-                longDescription: "This Power BI project delivers deep insights into US motor insurance claims from January to March. It features a multi-page interactive dashboard with advanced data modeling and DAX measures, providing comprehensive analysis of claims trends, fraud patterns, and vehicle intelligence. The project includes five main sections: Overview, Customer Profile, Claims & Incidents, Vehicle Intelligence, and Fraud Detection, each offering specialized insights into different aspects of insurance claims analysis.",
+                description: "Which types of incidents had the highest fraud rates in a sample of 1,000 US motor claims?",
+                longDescription: "I built a star schema around the claims table, linking each claim to its incident type, severity, date and vehicle make. I used DAX to compare the share of claims marked as fraudulent across premium bands and customer tenures.",
                 image: motorInsuranceWallpaper,
                 screenshots: [
                     motorInsuranceSc1,
@@ -236,18 +226,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "Data Modeling"],
                 features: [
-                    "Multi-page interactive dashboard with dynamic navigation",
-                    "Star schema data modeling for normalized tables",
-                    "Advanced fraud detection analytics",
-                    "Vehicle intelligence with model-specific insights",
-                    "Time-based claims trend analysis",
-                    "Demographic and behavioral segmentation"
+                    "Claim counts and average claim amounts by month",
+                    "State map and policyholder profiles",
+                    "Vehicle age, make and model comparisons"
                 ],
                 impact: [
-                    "Identified fraud patterns in low-premium customers",
-                    "Provided insights into vehicle risk factors",
-                    "Enabled better claims processing optimization",
-                    "Highlighted high-risk customer segments"
+                    "The low-premium group had a 50% fraud rate in this sample, compared with 24.7% overall.",
+                    "Single-vehicle collisions had a 29.03% fraud rate. For vehicle theft, it was 8.51%."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/Motor-Insurance-Claims-PowerBI",
@@ -256,8 +241,8 @@ const projectsData = {
             {
                 id: "4",
                 title: "Coffee Bean Sales Analytics",
-                description: "An interactive Power BI dashboard analyzing coffee bean sales across Saudi Arabia, with insights on product demand, city-level trends, and discount usage.",
-                longDescription: "This Power BI project provides a focused and visually cohesive analysis of coffee bean sales in 10 Saudi cities during 2023 and 2024. It features a single-page interactive dashboard with dynamic KPIs, product demand visuals, and discount usage insights. The dashboard enables users to explore monthly sales seasonality, city-wise performance, and customer behavior with slicers for year, product, and city.",
+                description: "Which coffee led in units sold, and which earned the most revenue across 10 Saudi cities?",
+                longDescription: "I built a single-page Power BI report for 2023 and 2024. Buyers can compare the quantities sold for each coffee origin in each city, then check how those rankings change when measured by revenue.",
                 image: coffeeBeanWallpaper,
                 screenshots: [
                     coffeeBeanSc1,
@@ -271,18 +256,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "Data Modeling"],
                 features: [
-                    "Interactive single-page dashboard design",
-                    "Monthly sales and quantity trend line chart",
-                    "City-level total sales bar chart with smart formatting",
-                    "Donut chart for discount usage comparison",
-                    "Matrix table showing regional product preferences",
-                    "Treemap breakdown of total sales by product type"
+                    "Year, city and product filters",
+                    "Monthly sales and units sold on the same chart",
+                    "Order counts with and without discounts"
                 ],
                 impact: [
-                    "Revealed top-performing products in each city",
-                    "Highlighted seasonal sales peaks across 2023–2024",
-                    "Provided clear comparison between discounted and non-discounted orders",
-                    "Demonstrated lightweight retail analytics using only Power Query and DAX"
+                    "Costa Rican beans led on volume with 4,452 units. Colombian beans led on revenue at $144,780.",
+                    "Discounts applied to 371 of 730 orders, or 50.82%."
                 ],
                 completionDate: "July 2025",
                 githubUrl: "https://github.com/shareef99997/Coffee-Bean-Sales-Analytics",
@@ -291,9 +271,9 @@ const projectsData = {
             {
                 id: "5",
                 title: "CRM Sales Analytics",
-                description: "An end-to-end Power BI dashboard analyzing customer sales performance, team productivity, and product trends using CRM pipeline data.",
-                longDescription: "This multi-page Power BI project delivers a comprehensive analysis of CRM sales data across clients, sales teams, and products. It uses clean modeling, advanced DAX, and custom visuals to highlight opportunities, revenue patterns, and client distribution. The dashboard includes consistent layout, dynamic KPIs, and filter-driven exploration. Pages include Sales Analytics, Performance Insights, Client Overview, and a high-level Overview page.",
-                image: crmWallpaper, // replace with actual image variable or filename
+                description: "A sales pipeline of 8,800 opportunities and two ways to measure the team’s win rate.",
+                longDescription: "I built a Power BI report connecting opportunities to accounts, products and sales teams. A sales manager can compare revenue with deal count, see which opportunities are still open and check how long wins and losses took to close.",
+                image: crmWallpaper,
                 screenshots: [
                     crmSc1,
                     crmSc2,
@@ -304,18 +284,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "Data Modeling"],
                 features: [
-                    "Unified multi-page dashboard layout with app-style navigation",
-                    "Sales funnel and stage performance breakdowns",
-                    "Dynamic cards for top agents, products, and teams",
-                    "Client segmentation by revenue and deal count",
-                    "Close duration analysis by stage and team",
-                    "Interactive filters for year, team, and sales rep"
+                    "Deal stages and closing times by outcome",
+                    "Agent and client rankings by revenue",
+                    "Regional win rates and monthly revenue trends"
                 ],
                 impact: [
-                    "Enabled clear visibility of team and product-level sales performance",
-                    "Highlighted top-performing clients and agents by revenue",
-                    "Identified pipeline bottlenecks and deal closing delays",
-                    "Showcased structured BI design using normalized CRM tables"
+                    "The team won 4,238 deals. That’s 48.16% of all opportunities and 63.15% of the 6,711 closed deals.",
+                    "GTXPro contributed $3.51M of the $10.01M in total revenue."
                 ],
                 completionDate: "August 2025",
                 githubUrl: "https://github.com/shareef99997/CRM-Sales-Analytics",
@@ -324,8 +299,8 @@ const projectsData = {
             {
                 id: "6",
                 title: "USA Real Estate Market Analysis",
-                description: "A comprehensive Python data analysis project exploring the U.S. real estate market, providing insights into housing prices, trends, and market dynamics.",
-                longDescription: "This Python project delivers a deep exploratory data analysis of the U.S. real estate market, analyzing a dataset of over 2.2 million property listings. The project includes data cleaning, visualization, and statistical analysis to uncover patterns in housing prices, property sizes, and market trends across different states and cities. The analysis provides valuable insights for both data analysts and business stakeholders.",
+                description: "How closely do bedroom and bathroom counts track asking prices across 2.2 million US listings?",
+                longDescription: "I cleaned more than 2.2 million listings with pandas, then compared prices across states and cities. I plotted price distributions and checked how strongly each property attribute correlated with the asking price.",
                 image: usaRealEstateWallpaper,
                 screenshots: [
                     usaRealEstateSc1,
@@ -340,18 +315,13 @@ const projectsData = {
                 categoryIcon: pythonIcon,
                 technologies: ["Python", "pandas", "matplotlib", "seaborn", "Jupyter Notebook"],
                 features: [
-                    "Large-scale data cleaning and preprocessing",
-                    "Advanced exploratory data analysis (EDA)",
-                    "Statistical insights and correlation analysis",
-                    "Geospatial market trend visualization",
-                    "Price distribution and correlation analysis",
-                    "State and city-level market analysis"
+                    "City and state rankings by mean asking price",
+                    "Listing counts by state",
+                    "Correlation matrix for price, room counts, lot size and home size"
                 ],
                 impact: [
-                    "Identified key market patterns in housing prices",
-                    "Provided insights into state-level market dominance",
-                    "Highlighted luxury market segments",
-                    "Enabled better market segmentation strategies"
+                    "Florida led the sample with roughly 250,000 listings, ahead of California and Texas.",
+                    "Price had a weak correlation with both bathroom count (0.17) and bedroom count (0.11)."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/USA-Real-Estate-Python-Project",
@@ -359,8 +329,8 @@ const projectsData = {
             {
                 id: "7",
                 title: "Nobel Prize Analysis",
-                description: "An advanced Python data analysis project exploring Nobel Prize winners from 1901 to 2023, providing insights into age, gender, and geographical trends.",
-                longDescription: "This Python project delivers a comprehensive analysis of the Nobel Prize winners dataset from 1901 to 2023. Through feature engineering and advanced visualizations, it uncovers trends related to age distribution, gender representation, and geographical patterns across different prize categories. The project includes detailed analysis of prize distribution, age patterns, and gender trends over time.",
+                description: "How has the age of Nobel laureates changed across award categories since 1901?",
+                longDescription: "I calculated each laureate’s age at the time of the award and grouped the results by decade and category. I also compared gender representation, countries of birth and the locations of affiliated institutions through 2023.",
                 image: nobelPrizeWallpaper,
                 screenshots: [
                     nobelPrizeSc1,
@@ -378,18 +348,13 @@ const projectsData = {
                 categoryIcon: pythonIcon,
                 technologies: ["Python", "pandas", "seaborn", "matplotlib", "plotly", "Jupyter Notebook"],
                 features: [
-                    "Feature engineering for age and time-based analysis",
-                    "Advanced visualization using Seaborn and Plotly",
-                    "Time-series analysis of prize distribution",
-                    "Geographical analysis of laureates",
-                    "Gender trend analysis over decades",
-                    "Category-specific insights and comparisons"
+                    "Age distributions and averages by decade",
+                    "Gender trends within each prize category",
+                    "Separate rankings for birth countries and institutional affiliations"
                 ],
                 impact: [
-                    "Revealed historical trends in Nobel Prize distribution",
-                    "Highlighted gender representation changes over time",
-                    "Provided insights into country-level contributions",
-                    "Enabled better understanding of prize categories"
+                    "The average age at the time of the award rose from about 54 in the 1950s to 69 in the early 2020s.",
+                    "Economics had the oldest recipients on average, while physics had the youngest."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/Nobel-Prize-Python-Project",
@@ -397,8 +362,8 @@ const projectsData = {
             {
                 id: "8",
                 title: "STC TV Analytics",
-                description: "A comprehensive Python project analyzing user behavior, forecasting demand, and building a recommendation system for STC TV streaming platform.",
-                longDescription: "This end-to-end Python project explores user engagement on STC TV, one of the largest streaming platforms in the region. It includes three main components: user behavior analysis, time-series forecasting, and a recommendation system. The project uses real-world data to provide actionable insights for business strategy and user experience improvement.",
+                description: "More than a million viewing records, a 60-day forecast and a prototype for recommending what to watch next.",
+                longDescription: "I compared audience size and viewing hours by video quality. I then used linear regression to forecast daily watch time and built a recommendation model that finds viewers with similar ratings.",
                 image: stcTvWallpaper,
                 screenshots: [
                     stcTvSc1,
@@ -411,18 +376,13 @@ const projectsData = {
                 categoryIcon: pythonIcon,
                 technologies: ["Python", "pandas", "matplotlib", "plotly", "scikit-learn", "statsmodels"],
                 features: [
-                    "User behavior analysis with time-series data",
-                    "ARIMA-based demand forecasting",
-                    "Collaborative filtering recommendation system",
-                    "HD/SD viewer pattern analysis",
-                    "Weekly seasonality detection",
-                    "Content recommendation engine"
+                    "SD and HD viewing patterns by audience size and watch time",
+                    "Daily watch time forecast for the next two months",
+                    "Collaborative filtering with cosine similarity"
                 ],
                 impact: [
-                    "Identified seasonal viewing patterns for targeted promotions",
-                    "Enabled HD subscription optimization",
-                    "Improved content discovery through recommendations",
-                    "Provided insights for time-based marketing"
+                    "The smaller SD audience watched roughly 268,000 hours, nearly three times the HD total.",
+                    "The model projected a decline from roughly 640 to 510 viewing hours a day over 60 days."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/STC-TV-Analytics-Python-Project",
@@ -430,8 +390,8 @@ const projectsData = {
             {
                 id: "9",
                 title: "World Nations SQL Analysis",
-                description: "An advanced SQL project analyzing global data across 239 countries, providing insights into demographics, economy, and cultural patterns using pure SQL queries.",
-                longDescription: "This SQL project explores global data using pure SQL queries, analyzing population trends, GDP performance, language diversity, and geographic distribution across 239 countries. The project uses a normalized MariaDB schema with 7 interconnected tables to provide comprehensive insights into world nations through complex querying, joins, and aggregations.",
+                description: "How do country rankings change when GDP is measured per person?",
+                longDescription: "I joined seven MariaDB tables covering 239 countries and territories. After checking the country and region keys, I used SQL to compare economic output, population growth and language use.",
                 image: nationsWallpaper,
                 screenshots: [
                     nationsSc1,
@@ -441,18 +401,13 @@ const projectsData = {
                 categoryIcon: sqlIcon,
                 technologies: ["SQL", "MariaDB", "DataCamp Datalab"],
                 features: [
-                    "Multi-table normalized database schema",
-                    "Complex SQL queries and joins",
-                    "Time-series population analysis",
-                    "Economic performance analysis",
-                    "Language diversity mapping",
-                    "Regional density calculations"
+                    "Roughly 9,500 country statistics records",
+                    "Population growth from 1986 to the last available year",
+                    "Regional population density and official language counts"
                 ],
                 impact: [
-                    "Provided insights into global population trends",
-                    "Highlighted economic powerhouses and growth stories",
-                    "Mapped language diversity across nations",
-                    "Identified regional density patterns"
+                    "The US ranked first by total GDP in the dataset. Luxembourg ranked first per person.",
+                    "Qatar’s recorded population grew by more than 500% over the period."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/World-Nations-SQL-Project",
@@ -460,8 +415,8 @@ const projectsData = {
             {
                 id: "10",
                 title: "Netflix Data Analysis",
-                description: "A PostgreSQL SQL project analyzing Netflix's content catalog, providing insights into content trends, ratings, and regional distribution.",
-                longDescription: "This PostgreSQL project analyzes Netflix's content catalog using advanced SQL techniques. It includes complex queries, string parsing, filtering, subqueries, CTEs, and window functions to extract business insights from semi-structured data. The project covers content type analysis, time and country trends, director and actor statistics, and genre distribution.",
+                description: "How should a catalog count a film produced in several countries?",
+                longDescription: "I split comma-separated country values into rows in PostgreSQL so each co-producing country received credit. I also analyzed genres, cast lists, content ratings and release dates.",
                 image: netflixWallpaper,
                 screenshots: [
                     netflixSc1,
@@ -471,18 +426,13 @@ const projectsData = {
                 categoryIcon: sqlIcon,
                 technologies: ["PostgreSQL", "pgAdmin", "SQL"],
                 features: [
-                    "Complex SQL queries and subqueries",
-                    "String parsing and array operations",
-                    "Window functions and CTEs",
-                    "Data classification and filtering",
-                    "Time-based trend analysis",
-                    "Multi-dimensional content analysis"
+                    "Array expansion with string_to_array and unnest",
+                    "Common table expressions and window functions",
+                    "Checks for titles with missing director credits"
                 ],
                 impact: [
-                    "Provided insights into content type distribution",
-                    "Highlighted regional content production patterns",
-                    "Enabled actor and director analysis",
-                    "Supported genre-based content strategy"
+                    "The United States, India and the UK led the production counts in this catalog.",
+                    "TV-MA was the most common maturity rating in the sample."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/Netflix-SQL-Project",
@@ -490,8 +440,8 @@ const projectsData = {
             {
                 id: "11",
                 title: "Customer Churn Analysis",
-                description: "An Excel dashboard project analyzing telecom customer churn using behavioral, demographic, and contractual data, providing executive-level insights and visualizations.",
-                longDescription: "This Excel dashboard project analyzes customer churn for a fictional telecom company using advanced Excel techniques. It includes interactive pivot tables, slicers, conditional formatting, and comprehensive visualizations to provide executive-ready insights on churn rates, age group analysis, and contract risk assessment.",
+                description: "An Excel analysis of which customer groups left a simulated telecom provider most often.",
+                longDescription: "I used pivot tables to compare cancellation rates across 6,687 customer accounts. The workbook shows both the number of customers in each age group and the share who left, alongside contract terms, usage and reasons for leaving.",
                 image: customerChurnWallpaper,
                 screenshots: [
                     customerChurnSc1,
@@ -502,18 +452,13 @@ const projectsData = {
                 categoryIcon: excelIcon,
                 technologies: ["Excel", "Pivot Tables", "Slicers", "Conditional Formatting"],
                 features: [
-                    "Interactive dashboard with slicers",
-                    "Advanced pivot table analysis",
-                    "State-level heatmaps",
-                    "Age group segmentation",
-                    "Contract risk assessment",
-                    "Data usage pattern analysis"
+                    "Churn rates by contract length and tenure",
+                    "State comparisons with conditional formatting",
+                    "Breakdown of competitor offers cited by departing customers"
                 ],
                 impact: [
-                    "Identified high-risk contract types",
-                    "Highlighted age-based churn patterns",
-                    "Provided state-level risk insights",
-                    "Enabled data-driven business decisions"
+                    "1,796 customers left, an overall churn rate of 26.86%.",
+                    "Churn reached 38.22% among seniors compared with 23% among customers under 30."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/Customer-Churn-Excel-Project",
@@ -521,8 +466,8 @@ const projectsData = {
             {
                 id: "12",
                 title: "Bike Buyers Dashboard",
-                description: "An Excel dashboard project analyzing potential bike buyers' demographics and purchasing behavior, providing insights into income, age, and commute patterns.",
-                longDescription: "This Excel dashboard project analyzes the demographics and behavior of potential bike buyers using advanced Excel techniques. It includes interactive pivot tables, slicers, and comprehensive visualizations to provide insights into purchasing decisions based on income, age, gender, education, and commute distance.",
+                description: "What distinguishes bike buyers from the rest of a 1,000-person sample?",
+                longDescription: "I used Excel pivot tables to compare buyers and non-buyers by income, age and commuting distance. Slicers let readers narrow the comparison by region, education and marital status.",
                 image: bikesExcelWallpaper,
                 screenshots: [
                     bikesExcelSc1,
@@ -534,18 +479,13 @@ const projectsData = {
                 categoryIcon: excelIcon,
                 technologies: ["Excel", "Pivot Tables", "Slicers", "Conditional Formatting"],
                 features: [
-                    "Interactive dashboard with multiple slicers",
-                    "Advanced data segmentation",
-                    "Income vs purchase analysis",
-                    "Age and commute pattern analysis",
-                    "Occupation-based market segmentation",
-                    "Regional purchase comparison"
+                    "Average income by gender and purchase decision",
+                    "Purchases by age group and individual age",
+                    "Commute distance grouped into mileage bands"
                 ],
                 impact: [
-                    "Identified key income thresholds for purchases",
-                    "Highlighted age-based purchasing patterns",
-                    "Provided insights into commute impact",
-                    "Enabled targeted marketing strategies"
+                    "481 of the 1,000 people in the sample bought a bike.",
+                    "The middle-aged group accounted for 375 of those 481 purchases."
                 ],
                 completionDate: "May 2025",
                 githubUrl: "https://github.com/shareef99997/Bike-Buyers-Excel-Dashboard",
@@ -553,8 +493,8 @@ const projectsData = {
             {
                 id: "13",
                 title: "Semsar - Home Services App",
-                description: "A Flutter-based home services marketplace connecting users with qualified service providers for home care, mechanics, electricity, plumbing, and barbering services.",
-                longDescription: "Semsar is a Flutter mobile application that serves as a marketplace for home services. Users can browse and book various services including home care, mechanics, electricity, plumbing, and barbering. The app features a streamlined booking process, order tracking, and status updates.",
+                description: "A Flutter app for choosing a home service provider, booking a visit and tracking the order.",
+                longDescription: "I built a mobile booking flow that brings provider availability, dates and service locations into one place. Customers can select a worker, set the address on a map and follow the booking after checkout.",
                 image: semsarWallpaper,
                 screenshots: [
                     semsarSc1,
@@ -569,20 +509,13 @@ const projectsData = {
                 categoryIcon: flutterIcon,
                 technologies: ["Flutter", "Dart", "Firebase", "Google Maps API"],
                 features: [
-                    "Service category browsing",
-                    "Service provider selection",
-                    "Date and time scheduling",
-                    "Location selection",
-                    "Order tracking and status updates",
-                    "Payment integration",
-                    "Profile management",
-                    "Secure authentication",
+                    "Service categories covering home care, repairs and personal services",
+                    "Provider ratings and appointment scheduling",
+                    "Firebase accounts and Google Maps location selection"
                 ],
                 impact: [
-                    "Streamlined service booking process",
-                    "Real-time order tracking",
-                    "User-friendly interface",
-                    "Service provider management"
+                    "Customers can compare available providers for their chosen day before booking.",
+                    "The order screen keeps the appointment details and current status together."
                 ],
                 completionDate: "March 2023",
                 githubUrl: "https://github.com/shareef99997/SEMSAR",
@@ -590,8 +523,8 @@ const projectsData = {
             {
                 id: "14",
                 title: "Drip-Store - E-commerce App",
-                description: "A comprehensive Flutter e-commerce application offering a wide range of products including clothing, furniture, and more, with advanced shopping features and user management.",
-                longDescription: "Drip-Store is a full-featured Flutter e-commerce application that allows users to browse and purchase a variety of products across multiple categories. The app includes advanced shopping features such as multi-item ordering, wishlist management, location-based delivery, and comprehensive user profile management.",
+                description: "A mobile storefront that carries shoppers from product discovery to delivery tracking.",
+                longDescription: "I built the Flutter shopping flow around a searchable catalog, saved products and a cart that supports multiple items. I used Firebase for accounts and Google Maps for delivery locations.",
                 image: dripStoreWallpaper,
                 screenshots: [
                     dripStoreSc1,
@@ -605,24 +538,13 @@ const projectsData = {
                 categoryIcon: flutterIcon,
                 technologies: ["Flutter", "Dart", "Firebase", "Google Maps API"],
                 features: [
-                    "Multi-category product browsing",
-                    "Multi-item cart management",
-                    "Wishlist functionality",
-                    "Saved location management",
-                    "Multiple payment options",
-                    "Order tracking and editing",
-                    "Advanced user authentication",
-                    "Social media login integration",
-                    "Profile management",
-                    "Order history"
+                    "Product and brand browsing with a wishlist",
+                    "Cart editing and checkout with multiple payment options",
+                    "Social sign-in, saved addresses and order history"
                 ],
                 impact: [
-                    "Seamless shopping experience",
-                    "Enhanced user engagement",
-                    "Secure payment processing",
-                    "Location-based delivery",
-                    "Social integration",
-                    "User-friendly interface"
+                    "Returning shoppers can reuse a saved delivery location at checkout.",
+                    "Customers can revisit orders to check their status or edit details."
                 ],
                 completionDate: "January 2024",
                 githubUrl: "https://github.com/shareef99997/drip",
@@ -630,8 +552,8 @@ const projectsData = {
             {
                 id: "15",
                 title: "26 Ideas - Digital Marketing Agency",
-                description: "A modern React-based website for a digital marketing agency featuring a responsive design, SEO optimization, and comprehensive marketing services showcase.",
-                longDescription: "The official website for 26 Ideas, a leading digital marketing agency in Saudi Arabia. Built with React, this website features a sleek, modern design with smooth animations, optimized performance, and full SEO capabilities. The site includes sections for showcasing services, company culture, and client testimonials.",
+                description: "A multilingual React site for a Saudi agency’s technology services, products and articles.",
+                longDescription: "I built responsive pages for 26 Ideas with right-to-left Arabic navigation. I organized the site around what prospective clients need to see before contacting the team, from services and products to articles and company information.",
                 image: ideasWallpaper,
                 screenshots: [
                     ideasSc1,
@@ -644,22 +566,13 @@ const projectsData = {
                 categoryIcon: reactIcon,
                 technologies: ["React", "SEO Optimization"],
                 features: [
-                    "Responsive design with smooth animations",
-                    "SEO-optimized content and meta tags",
-                    "Modern UI/UX with interactive elements",
-                    "Multi-language support",
-                    "Contact form integration",
-                    "Blog section with categorization",
-                    "Performance optimization",
-                    "Social media integration"
+                    "Language switching and right-to-left layouts",
+                    "Article categories and page metadata for search",
+                    "Contact form and direct WhatsApp link"
                 ],
                 impact: [
-                    "Enhanced user engagement with animations",
-                    "Improved SEO rankings",
-                    "Professional company representation",
-                    "Easy content management",
-                    "Modern and professional design",
-                    "Mobile-friendly interface"
+                    "Potential clients can explore services and reach the team directly from the site.",
+                    "Job seekers have a separate route to the careers section."
                 ],
                 completionDate: "June 2024",
                 githubUrl: "https://github.com/shareef99997/26-ideas",
@@ -667,9 +580,9 @@ const projectsData = {
             },
             {
                 id: "16",
-                title: "House Idea - Real Estate Marketing",
-                description: "A modern React website for a real estate marketing agency featuring impressive animations, property showcase, and comprehensive service offerings.",
-                longDescription: "The official website for House Idea Real Estate, a leading real estate marketing agency. Built with React, this website features a stunning design with smooth animations, interactive property showcase, and comprehensive marketing services. The site includes sections for showcasing projects, company expertise, and client testimonials.",
+                title: "House Idea Real Estate",
+                description: "An Arabic and English property showcase for a Saudi real estate marketing agency.",
+                longDescription: "I built a React site for House Idea that connects a filterable project gallery with the agency’s services. I gave prospective buyers a way to register interest and reach the team while browsing properties.",
                 image: realEstateWallpaper,
                 screenshots: [
                     realEstateSc1,
@@ -681,19 +594,13 @@ const projectsData = {
                 categoryIcon: reactIcon,
                 technologies: ["React", "SEO Optimization"],
                 features: [
-                    "Interactive property showcase",
-                    "Smooth scroll animations",
-                    "Project gallery with filters",
-                    "Contact form integration",
-                    "Client testimonials"
+                    "Responsive project gallery with filters",
+                    "Arabic and English navigation",
+                    "Interest form and WhatsApp contact"
                 ],
                 impact: [
-                    "Enhanced property presentation",
-                    "Improved user engagement",
-                    "Professional company representation",
-                    "Easy property discovery",
-                    "Modern and immersive design",
-                    "Mobile-friendly interface"
+                    "Visitors can narrow the gallery to relevant projects and register their interest.",
+                    "The header keeps language switching and contact details available across pages."
                 ],
                 completionDate: "July 2024",
                 githubUrl: "https://github.com/shareef99997/house-idea",
@@ -714,8 +621,8 @@ const projectsData = {
             {
                 id: "1",
                 title: "تحليل أداء مبيعات الإلكترونيات العالمية",
-                description: "لوحة قياس متقدمة في Power BI تقدم رؤى إدارية للبائع الإلكتروني العالمي، حيث تحوّل البيانات الخام إلى معلومات قابلة للتنفيذ.",
-                longDescription: "هذا المشروع في Power BI يوفر تحليلات أعمال شاملة للبائع الإلكتروني العالمي. يتضمن لوحة قياس متعددة الصفحات مع تبديل KPI الديناميكي، ونموذج بيانات متعدد الجداول، وتصورات متقدمة. يتضمن المشروع أربعة أقسام رئيسية: نظرة عامة، أداء المبيعات، ديموغرافية العملاء، وأداء المتاجر، كل منها يوفر رؤى عميقة في جوانب مختلفة من الأعمال.",
+                description: "باع متجر إلكترونيات نحو 198 ألف وحدة. ما المنتجات التي حققت أعلى الإيرادات؟",
+                longDescription: "ربطت بيانات المبيعات بالمنتجات والفروع والعملاء في نموذج واحد في Power BI. يستطيع مدير المبيعات تتبّع التغيّر في الإيرادات حتى فئة المنتج، ومقارنة أداء الفروع، ومراجعة سرعة تجهيز الطلبات.",
                 image: globalElectronicsWallpaper,
                 screenshots: [
                     globalElectronicsSc1,
@@ -729,18 +636,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "نمذجة البيانات"],
                 features: [
-                    "لوحة قياس متعددة الصفحات مع تبديل KPI ديناميكي",
-                    "نموذج بيانات متعدد الجداول متقدم",
-                    "تحليل قطاعات العملاء وقيمة الحياة المفيدة",
-                    "تحليل أداء المتاجر مع مقاييس حجم الإيرادات",
-                    "رؤى حول الطلبات والتوصيل مع تحليل الاتجاهات",
-                    "تنقل سلس باستخدام علامات التبويب"
+                    "ثمانية مؤشرات في صفحة الملخص، منها متوسط قيمة الطلب والقيمة الدائمة للعميل",
+                    "مقارنة مساحة كل فرع بإيراداته",
+                    "تفاصيل الطلبات ومدة تجهيزها حسب الدولة"
                 ],
                 impact: [
-                    "تحديد فئات المنتجات ذات الإيرادات العالية للتسويق المستهدف",
-                    "تحسين عمليات المتاجر من خلال كشف مقاييس الكفاءة",
-                    "تحسين استراتيجيات الاحتفاظ بالعملاء باستخدام تحليل CLV",
-                    "تحسين عمليات التوصيل من خلال تحليل الاتجاهات"
+                    "استحوذت أجهزة الحاسوب على 34.62% من إجمالي مبيعات بلغ 55.76 مليون دولار، تلتها الأجهزة المنزلية بنسبة 19.36%.",
+                    "بلغ عدد الطلبات ذروته في 2019 مع استمرار انخفاض متوسط مدة تجهيز الطلب."
                 ],
                 completionDate: "مارس 2025",
                 githubUrl: "https://github.com/shareef99997/Global-Electronics-Retail-PowerBI",
@@ -749,8 +651,8 @@ const projectsData = {
             {
                 id: "2",
                 title: "تحليل الموارد البشرية في Atlas Labs",
-                description: "لوحة قياس متقدمة في Power BI تقدم رؤى استراتيجية للموارد البشرية في Atlas Labs، حيث تحوّل بيانات الموظفين إلى ذكاء عمل قابل للتنفيذ.",
-                longDescription: "هذا المشروع في Power BI يوفر تحليلات موارد بشرية شاملة لـ Atlas Labs. يتضمن لوحة قياس متعددة الصفحات مع نمذجة متقدمة ومقاييس DAX، مما يوفر رؤى حول معدلات الاستقالة، الأداء، والديموغرافيا. يتضمن المشروع أربعة أقسام رئيسية: نظرة عامة، الديموغرافيا، تتبع الأداء، وتحليل معدلات الاستقالة، كل منها يوفر رؤى عميقة في جوانب مختلفة من إدارة القوى العاملة.",
+                description: "تحليل مغادرة الموظفين للعمل بحسب ساعات العمل الإضافية وسنوات الخدمة في عينة من 1,470 موظفًا.",
+                longDescription: "ربطت سجلات الموظفين بتقييمات الأداء في Power BI. يعرض التقرير معدلات المغادرة إلى جانب أعداد الموظفين ويتيح لفريق الموارد البشرية مقارنة النتائج حسب المسمى الوظيفي وتكرار السفر ومدة الخدمة.",
                 image: atlasLabWallpaper,
                 screenshots: [
                     atlasLabSc1,
@@ -763,18 +665,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "نمذجة البيانات"],
                 features: [
-                    "لوحة قياس موارد بشرية متعددة الصفحات مع التنقل الديناميكي",
-                    "نمذجة نجمة متقدمة للبيانات",
-                    "تتبع الأداء الفردي مع خط زمني للرضا",
-                    "تحليل معدلات الاستقالة مع خيارات تصنيف متعددة",
-                    "تصورات متقدمة مع محاور مزدوجة وتصورات مركبة",
-                    "تحليل اتجاهات الأداء على أساس الزمن"
+                    "مقاييس بلغة DAX لحساب عدد الموظفين على رأس العمل ومعدل المغادرة",
+                    "اتجاهات التوظيف حسب السنة والقسم",
+                    "سجل تقييمات الأداء والرضا الوظيفي لكل موظف"
                 ],
                 impact: [
-                    "تحديد عوامل رئيسية لمعدلات الاستقالة",
-                    "تقديم رؤى حول ديموغرافيا القوى العاملة",
-                    "تمكين تتبع اتجاهات أداء الموظفين",
-                    "إظهار المناطق التي تحتاج إلى تحسين التنوع"
+                    "غادر العمل 237 موظفًا، أي 16.1% من العينة.",
+                    "بلغ معدل المغادرة لدى من يعملون ساعات إضافية نحو ثلاثة أضعاف المعدل لدى بقية الموظفين."
                 ],
                 completionDate: "أبريل 2025",
                 githubUrl: "https://github.com/shareef99997/Atlas-Lab-HR-Project",
@@ -783,8 +680,8 @@ const projectsData = {
             {
                 id: "3",
                 title: "تحليل مطالبات التأمين على السيارات",
-                description: "لوحة قياس شاملة في Power BI تحلل مطالبات التأمين على السيارات في الولايات المتحدة، وتقدم رؤى حول اكتشاف الاحتيال، ومخاطر المركبات، وسلوك العملاء.",
-                longDescription: "هذا المشروع في Power BI يقدم رؤى عميقة حول مطالبات التأمين على السيارات في الولايات المتحدة من يناير إلى مارس. يتضمن لوحة قياس متعددة الصفحات مع نمذجة متقدمة ومقاييس DAX، ويقدم تحليلًا شاملًا لتوجهات المطالبات، وأنماط الاحتيال، وذكاء المركبات. يتضمن المشروع خمسة أقسام رئيسية: نظرة عامة، ملف العميل، المطالبات والحوادث، ذكاء المركبات، واكتشاف الاحتيال، كل منها يقدم رؤى متخصصة في جوانب مختلفة من تحليل مطالبات التأمين.",
+                description: "ما أنواع الحوادث التي سجّلت أعلى نسب الاحتيال في عيّنة من ألف مطالبة تأمين على المركبات في الولايات المتحدة؟",
+                longDescription: "صمّمت نموذج بيانات نجميًا يتوسطه جدول المطالبات ويربط كل مطالبة بنوع الحادث وشدّته وتاريخه والشركة المصنّعة للمركبة. استخدمت DAX لمقارنة نسب المطالبات المصنّفة احتيالية حسب قيمة قسط التأمين ومدة تعامل العميل مع الشركة.",
                 image: motorInsuranceWallpaper,
                 screenshots: [
                     motorInsuranceSc1,
@@ -798,18 +695,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "نمذجة البيانات"],
                 features: [
-                    "لوحة قياس متعددة الصفحات مع التنقل الديناميكي",
-                    "نمذجة نجمة متقدمة للبيانات",
-                    "تحليل متقدم لاكتشاف الاحتيال",
-                    "ذكاء المركبات مع رؤى خاصة للنموذج",
-                    "تحليل توجهات المطالبات على أساس الزمن",
-                    "تحليل ديموغرافي وسلوك العملاء"
+                    "عدد المطالبات ومتوسط قيمتها حسب الشهر",
+                    "خريطة المطالبات حسب الولاية وبيانات حاملي الوثائق",
+                    "مقارنة المركبات حسب العمر والشركة المصنّعة والطراز"
                 ],
                 impact: [
-                    "تحديد أنماط الاحتيال في العملاء ذوي الأقساط المنخفضة",
-                    "تقديم رؤى حول عوامل مخاطر المركبات",
-                    "تمكين تحسين معالجة المطالبات",
-                    "إظهار شرائح العملاء عالية المخاطر"
+                    "بلغت نسبة المطالبات المصنّفة احتيالية 50% في شريحة الأقساط المنخفضة، مقابل 24.7% في العينة كاملة.",
+                    "بلغت النسبة 29.03% في حوادث المركبة الواحدة و8.51% في حالات سرقة المركبات."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/Motor-Insurance-Claims-PowerBI",
@@ -818,8 +710,8 @@ const projectsData = {
             {
                 id: "4",
                 title: "تحليل مبيعات حبوب القهوة",
-                description: "لوحة تفاعلية في Power BI لتحليل مبيعات حبوب القهوة في السعودية، مع رؤى حول الطلب على المنتجات، والتوجهات حسب المدينة، واستخدام الخصومات.",
-                longDescription: "يقدم هذا المشروع في Power BI تحليلًا بصريًا مبسطًا ومركزًا لمبيعات حبوب القهوة في 10 مدن سعودية خلال عامي 2023 و2024. يتضمن لوحة تفاعلية بصفحة واحدة تحتوي على مؤشرات أداء ديناميكية، ورسوم توضح توجهات المنتجات، واستخدام الخصومات. تتيح اللوحة للمستخدمين استكشاف موسمية المبيعات الشهرية، وأداء المدن، وسلوك العملاء من خلال عوامل تصفية للعام والمنتج والمدينة.",
+                description: "أي أنواع البن تصدّر المبيعات بالكمية وأيها حقق أعلى الإيرادات في عشر مدن سعودية؟",
+                longDescription: "صمّمت تقريرًا من صفحة واحدة في Power BI لمبيعات عامي 2023 و2024. يمكن لفريق المشتريات مقارنة الكميات المباعة حسب بلد منشأ البن في كل مدينة، ثم مراجعة ترتيب الأصناف حسب الإيرادات.",
                 image: coffeeBeanWallpaper,
                 screenshots: [
                     coffeeBeanSc1,
@@ -833,18 +725,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "نمذجة البيانات"],
                 features: [
-                    "لوحة تفاعلية بصفحة واحدة بتصميم بسيط",
-                    "مخطط خطي لتوجه المبيعات والكمية شهريًا",
-                    "مخطط شريطي لمبيعات المدن مع تنسيق ذكي",
-                    "مخطط دائري لمقارنة استخدام الخصومات",
-                    "جدول مصفوفة يوضح تفضيلات المنتجات حسب المدينة",
-                    "مخطط Treemap لتوزيع المبيعات حسب نوع المنتج"
+                    "تصفية النتائج حسب السنة والمدينة والمنتج",
+                    "مقارنة قيمة المبيعات الشهرية بعدد الوحدات المباعة",
+                    "عدد الطلبات التي شملها خصم وتلك التي بيعت بالسعر الكامل"
                 ],
                 impact: [
-                    "كشف عن المنتجات الأعلى مبيعًا في كل مدينة",
-                    "إبراز فترات الذروة الموسمية للمبيعات في 2023 و2024",
-                    "توفير مقارنة واضحة بين الطلبات المخصومة وغير المخصومة",
-                    "عرض تحليلات مبيعات تجزئة خفيفة باستخدام Power Query و DAX فقط"
+                    "تصدّر البن الكوستاريكي المبيعات بالكمية بواقع 4,452 وحدة، بينما حقق البن الكولومبي أعلى إيرادات بقيمة 144,780 دولارًا.",
+                    "شملت الخصومات 371 طلبًا من أصل 730، أي 50.82% من الطلبات."
                 ],
                 completionDate: "يوليو 2025",
                 githubUrl: "https://github.com/shareef99997/Coffee-Bean-Sales-Analytics",
@@ -853,8 +740,8 @@ const projectsData = {
             {
                 id: "5",
                 title: "تحليل مبيعات العملاء (CRM)",
-                description: "لوحة معلومات تفاعلية باستخدام Power BI لتحليل مبيعات العملاء، أداء الفرق، واتجاهات المنتجات من خلال بيانات نظام إدارة علاقات العملاء.",
-                longDescription: "يقدم هذا المشروع متعدد الصفحات في Power BI تحليلًا شاملًا لبيانات مبيعات العملاء من نظام CRM، ويغطي أداء الفرق، سلوك العملاء، والمبيعات حسب المنتج. يعتمد المشروع على نمذجة بيانات منظمة وقياسات DAX متقدمة، ويتميّز بتصميم موحّد يشبه التطبيقات مع تنقل جانبي ومرشحات ديناميكية. يشمل التقرير صفحات: تحليلات المبيعات، رؤى الأداء، نظرة على العملاء، وصفحة ملخص عامة.",
+                description: "تحليل 8,800 فرصة بيعية ومقارنة طريقتين لحساب نسبة الفوز بالصفقات.",
+                longDescription: "بنيت تقريرًا في Power BI يربط الفرص البيعية بالعملاء والمنتجات وفرق المبيعات. يستطيع مدير المبيعات مقارنة الإيرادات بعدد الصفقات، ومراجعة الفرص المفتوحة، وقياس المدة التي استغرقها إغلاق الصفقات الرابحة والخاسرة.",
                 image: crmWallpaper,
                 screenshots: [
                     crmSc1,
@@ -866,18 +753,13 @@ const projectsData = {
                 categoryIcon: powerbiIcon,
                 technologies: ["Power BI", "DAX", "Power Query", "نمذجة البيانات"],
                 features: [
-                    "تصميم موحّد متعدد الصفحات بأسلوب تطبيقات",
-                    "تحليل أداء المبيعات حسب مراحل الصفقة",
-                    "بطاقات ديناميكية لأفضل المندوبين والمنتجات والفرق",
-                    "تصنيف العملاء حسب الإيرادات وعدد الصفقات",
-                    "تحليل مدة إغلاق الصفقة حسب المرحلة والفريق",
-                    "مرشحات تفاعلية للسنة والفريق والمندوب"
+                    "مراحل البيع ومدة الإغلاق حسب النتيجة",
+                    "ترتيب مندوبي المبيعات والعملاء حسب الإيرادات",
+                    "نسب الفوز حسب المنطقة وتغيّر الإيرادات شهريًا"
                 ],
                 impact: [
-                    "توفير رؤية واضحة لأداء الفرق والمبيعات حسب المنتج",
-                    "تحديد أفضل العملاء والمندوبين من حيث الإيرادات",
-                    "اكتشاف عنق الزجاجة في المراحل وتأخير الإغلاق",
-                    "عرض تصميم BI منظم باستخدام جداول CRM المهيكلة"
+                    "ربح الفريق 4,238 صفقة، أي 48.16% من جميع الفرص و63.15% من أصل 6,711 صفقة مغلقة.",
+                    "حقق منتج GTXPro إيرادات بقيمة 3.51 مليون دولار من إجمالي 10.01 مليون دولار."
                 ],
                 completionDate: "أغسطس 2025",
                 githubUrl: "https://github.com/shareef99997/CRM-Sales-Analytics",
@@ -886,8 +768,8 @@ const projectsData = {
             {
                 id: "6",
                 title: "تحليل سوق العقارات في الولايات المتحدة",
-                description: "مشروع تحليل بيانات شامل برمجة Python يستكشف سوق العقارات في الولايات المتحدة، ويقدم رؤى حول أسعار المنازل، التوجهات، وديناميكيات السوق.",
-                longDescription: "هذا المشروع برمجة Python يقدم تحليل استكشافي عميق لسوق العقارات في الولايات المتحدة، حيث يحلل مجموعة بيانات تزيد على 2.2 مليون إدراج عقاري. يتضمن المشروع تنظيف البيانات، والتحليل البصري، والتحليل الإحصائي لاكتشاف أنماط في أسعار المنازل، وأحجام العقارات، وتوجهات السوق في مختلف الولايات والمدن. يوفر التحليل رؤى قيمة لكل من محللي البيانات والمساهمين في الأعمال.",
+                description: "ما مدى ارتباط أسعار العقارات بعدد غرف النوم والحمّامات في 2.2 مليون إعلان أمريكي؟",
+                longDescription: "نظّفت بيانات أكثر من 2.2 مليون إعلان عقاري باستخدام pandas، ثم قارنت الأسعار بين الولايات والمدن. رسمت توزيع الأسعار وحسبت معامل الارتباط بين كل خاصية من خصائص العقار وسعر العرض.",
                 image: usaRealEstateWallpaper,
                 screenshots: [
                     usaRealEstateSc1,
@@ -902,18 +784,13 @@ const projectsData = {
                 categoryIcon: pythonIcon,
                 technologies: ["Python", "pandas", "matplotlib", "seaborn", "Jupyter Notebook"],
                 features: [
-                    "تنظيف البيانات على نطاق واسع وتنظيمها",
-                    "تحليل استكشافي متقدم للبيانات (EDA)",
-                    "تحليلات إحصائية وتحليل الارتباطات",
-                    "تصورات جغرافية لتوجهات السوق",
-                    "تحليل توزيع الأسعار والارتباطات",
-                    "تحليل السوق على مستوى الولاية والمدينة"
+                    "ترتيب الولايات والمدن حسب متوسط سعر العرض",
+                    "عدد الإعلانات في كل ولاية",
+                    "مصفوفة ارتباط للسعر وعدد الغرف ومساحة الأرض والمنزل"
                 ],
                 impact: [
-                    "تحديد أنماط السوق الرئيسية في أسعار المنازل",
-                    "تقديم رؤى حول هيمنة السوق على مستوى الولاية",
-                    "إظهار شرائح السوق الفاخرة",
-                    "تمكين استراتيجيات تقسيم السوق بشكل أفضل"
+                    "تصدّرت فلوريدا العينة بنحو 250 ألف إعلان، تلتها كاليفورنيا ثم تكساس.",
+                    "كان ارتباط السعر ضعيفًا بعدد الحمّامات (0.17) وعدد غرف النوم (0.11)."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/USA-Real-Estate-Python-Project",
@@ -921,8 +798,8 @@ const projectsData = {
             {
                 id: "7",
                 title: "تحليل جوائز نوبل",
-                description: "مشروع تحليل بيانات متقدم برمجة Python يستكشف الفائزين بجوائز نوبل من 1901 إلى 2023، ويقدم رؤى حول توزيع الأعمار، والجنس، والأنماط الجغرافية.",
-                longDescription: "هذا المشروع برمجة Python يقدم تحليل شامل لمجموعة بيانات الفائزين بجوائز نوبل من 1901 إلى 2023. من خلال هندسة الميزات والتصورات المتقدمة، يكشف عن توجهات مرتبطة بتوزيع الأعمار، وتمثيل الجنس، وأنماط جغرافية عبر فئات الجوائز المختلفة. يتضمن المشروع تحليلًا تفصيليًا لتوزيع الجوائز، وأنماط الأعمار، والأنماط الجغرافية عبر الزمن.",
+                description: "كيف تغيّرت أعمار الفائزين بجائزة نوبل في مختلف فروع الجائزة منذ عام 1901؟",
+                longDescription: "حسبت عمر كل فائز عند حصوله على الجائزة وجمّعت النتائج حسب العقد وفئة الجائزة. وشملت المقارنة توزيع الفائزين حسب الجنس وبلد الميلاد ومقرّ المؤسسة التي ينتمون إليها حتى عام 2023.",
                 image: nobelPrizeWallpaper,
                 screenshots: [
                     nobelPrizeSc1,
@@ -940,18 +817,13 @@ const projectsData = {
                 categoryIcon: pythonIcon,
                 technologies: ["Python", "pandas", "seaborn", "matplotlib", "plotly", "Jupyter Notebook"],
                 features: [
-                    "هندسة الميزات لتحليل الأعمار والوقت",
-                    "تصور متقدم باستخدام Seaborn و Plotly",
-                    "تحليل تسلسلي لتوزيع الجوائز",
-                    "تحليل جغرافي للحاصلين على الجوائز",
-                    "تحليل توجهات الجنس عبر العقود",
-                    "مقارنة وتحليلات فئوية"
+                    "توزيع الأعمار ومتوسطها في كل عقد",
+                    "تغيّر تمثيل النساء والرجال حسب فرع الجائزة",
+                    "ترتيب مستقل لبلدان الميلاد ومقارّ المؤسسات"
                 ],
                 impact: [
-                    "كشف توجهات تاريخية في توزيع جوائز نوبل",
-                    "إظهار تغيرات تمثيل الجنس عبر الزمن",
-                    "تقديم رؤى حول المساهمات على مستوى الدولة",
-                    "تمكين فهم أفضل لفئات الجوائز"
+                    "ارتفع متوسط العمر عند الفوز من نحو 54 عامًا في خمسينيات القرن الماضي إلى 69 عامًا في بداية عشرينيات هذا القرن.",
+                    "سجّل الفائزون في الاقتصاد أعلى متوسط عمر، وسجّل الفائزون في الفيزياء أدناه."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/Nobel-Prize-Python-Project",
@@ -959,8 +831,8 @@ const projectsData = {
             {
                 id: "8",
                 title: "تحليل STC TV",
-                description: "مشروع شامل برمجة Python يحلل سلوك المستخدم، ويتوقع الطلب، ويبني نظام توصية لمنصة البث STC TV.",
-                longDescription: "هذا مشروع من البداية إلى النهاية برمجة Python يستكشف سلوك المستخدم على STC TV، واحدة من أكبر منصات البث في المنطقة. يتضمن ثلاثة مكونات رئيسية: تحليل سلوك المستخدم، وتنبؤ الطلب، ونظام توصية. يستخدم المشروع بيانات حقيقية لتوفير رؤى قابلة للتنفيذ لاستراتيجية الأعمال وتحسين تجربة المستخدم.",
+                description: "تحليل أكثر من مليون سجل مشاهدة للتنبؤ بالطلب على مدى 60 يومًا واقتراح محتوى لكل مشاهد.",
+                longDescription: "قارنت أعداد المشاهدين وساعات المشاهدة حسب جودة البث. استخدمت الانحدار الخطي لتوقّع مدة المشاهدة اليومية، وبنيت نموذج توصية يبحث عن مشاهدين تتشابه تقييماتهم.",
                 image: stcTvWallpaper,
                 screenshots: [
                     stcTvSc1,
@@ -973,18 +845,13 @@ const projectsData = {
                 categoryIcon: pythonIcon,
                 technologies: ["Python", "pandas", "matplotlib", "plotly", "scikit-learn", "statsmodels"],
                 features: [
-                    "تحليل سلوك المستخدم مع بيانات تسلسلية زمنية",
-                    "تنبؤ الطلب باستخدام ARIMA",
-                    "نظام توصية بالترشيح التعاوني",
-                    "تحليل نمط المشاهدين HD/SD",
-                    "اكتشاف موسمية أسبوعية",
-                    "محرك توصية للمحتوى"
+                    "مقارنة عدد المشاهدين ومدة المشاهدة بين البث العادي وعالي الدقة",
+                    "توقع ساعات المشاهدة اليومية للشهرين التاليين",
+                    "نظام توصية بالتصفية التعاونية وقياس التشابه بجيب التمام"
                 ],
                 impact: [
-                    "تحديد أنماط المشاهدة الموسمية للترويج المستهدف",
-                    "تمكين تحسين الاشتراكات HD",
-                    "تحسين اكتشاف المحتوى من خلال التوصيات",
-                    "تقديم رؤى للتسويق القائم على الوقت"
+                    "سجّل جمهور البث العادي نحو 268 ألف ساعة مشاهدة رغم قلة عدده، وهو ما يقارب ثلاثة أضعاف ساعات المشاهدة عالية الدقة.",
+                    "توقّع النموذج تراجع المشاهدة من نحو 640 إلى 510 ساعات يوميًا خلال 60 يومًا."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/STC-TV-Analytics-Python-Project",
@@ -992,8 +859,8 @@ const projectsData = {
             {
                 id: "9",
                 title: "تحليل دول العالم باستخدام SQL",
-                description: "مشروع متقدم في SQL يحلل البيانات العالمية عبر 239 دولة، ويقدم رؤى حول الديموغرافيا، والاقتصاد، والأنماط الثقافية باستخدام استعلامات SQL البحتة.",
-                longDescription: "هذا المشروع SQL يستكشف البيانات العالمية باستخدام استعلامات SQL البحتة، حيث يحلل توجهات السكان، وأداء الناتج المحلي الإجمالي، وتنوع اللغات، والتوزيع الجغرافي عبر 239 دولة. يستخدم المشروع مخطط قاعدة بيانات مطبقة في MariaDB مع 7 جداول متصلة لتوفير رؤى شاملة حول دول العالم من خلال استعلامات معقدة، وانضمامات، وتوافقات.",
+                description: "كيف يتغيّر ترتيب الدول عند احتساب نصيب الفرد من الناتج المحلي الإجمالي؟",
+                longDescription: "ربطت سبعة جداول في MariaDB تغطي 239 دولة وإقليمًا. تحقّقت من مفاتيح الربط بين الدول والمناطق، ثم استخدمت SQL لمقارنة الناتج المحلي والنمو السكاني واللغات المستخدمة.",
                 image: nationsWallpaper,
                 screenshots: [
                     nationsSc1,
@@ -1003,18 +870,13 @@ const projectsData = {
                 categoryIcon: sqlIcon,
                 technologies: ["SQL", "MariaDB", "DataCamp Datalab"],
                 features: [
-                    "مخطط قاعدة بيانات متعدد الجداول مطبقة",
-                    "استعلامات SQL معقدة وانضمامات",
-                    "تحليل تسلسلي للسكان",
-                    "تحليل أداء الاقتصاد",
-                    "رسم خريطة تنوع اللغات",
-                    "حسابات الكثافة الإقليمية"
+                    "تحليل نحو 9,500 سجل من إحصاءات الدول",
+                    "حساب النمو السكاني من 1986 إلى آخر سنة متاحة",
+                    "الكثافة السكانية حسب المنطقة وعدد اللغات الرسمية"
                 ],
                 impact: [
-                    "تقديم رؤى حول توجهات السكان العالمية",
-                    "إظهار القوى الاقتصادية النامية والقصص النمو",
-                    "رسم خريطة تنوع اللغات عبر الدول",
-                    "تحديد أنماط الكثافة الإقليمية"
+                    "تصدّرت الولايات المتحدة البيانات من حيث إجمالي الناتج المحلي، وتصدّرت لوكسمبورغ من حيث نصيب الفرد.",
+                    "زاد عدد سكان قطر المسجّل بأكثر من 500% خلال فترة الدراسة."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/World-Nations-SQL-Project",
@@ -1022,8 +884,8 @@ const projectsData = {
             {
                 id: "10",
                 title: "تحليل Netflix باستخدام SQL",
-                description: "مشروع PostgreSQL يحلل مكتبة محتوى Netflix، ويقدم رؤى حول توجهات المحتوى، والتقييمات، وتوزيع المناطق.",
-                longDescription: "هذا المشروع PostgreSQL يحلل مكتبة محتوى Netflix باستخدام تقنيات SQL المتقدمة. يتضمن استعلامات معقدة، وتحليل النصوص، وتصفية، واستعلامات فرعية، وعمليات CTE، ووظائف نوافذ لاستخراج رؤى أعمال من بيانات شبه منظمة. يغطي المشروع تحليل نوع المحتوى، وتوجهات الزمن والمنطقة، وإحصائيات المخرجين والممثلين، وتوزيع الأنواع.",
+                description: "كيف نحتسب في إحصاءات المكتبة فيلمًا اشتركت عدة دول في إنتاجه؟",
+                longDescription: "استخدمت PostgreSQL لفصل أسماء الدول الواردة في حقل واحد إلى صفوف مستقلة بحيث يُحتسب الفيلم لكل دولة شاركت في إنتاجه. وحلّلت أيضًا أنواع المحتوى وأسماء الممثلين والتصنيفات العمرية وتواريخ الإصدار.",
                 image: netflixWallpaper,
                 screenshots: [
                     netflixSc1,
@@ -1033,18 +895,13 @@ const projectsData = {
                 categoryIcon: sqlIcon,
                 technologies: ["PostgreSQL", "pgAdmin", "SQL"],
                 features: [
-                    "استعلامات SQL معقدة واستعلامات فرعية",
-                    "تحليل النصوص وعمليات المصفوفات",
-                    "وظائف نوافذ وعمليات CTE",
-                    "تصنيف البيانات وتصفية",
-                    "تحليل توجهات الزمن والمنطقة",
-                    "تحليل متعدد الأبعاد للمحتوى"
+                    "فصل القيم باستخدام دالّتَي string_to_array وunnest",
+                    "تعبيرات الجداول المشتركة ودوال النوافذ",
+                    "تحديد الأعمال التي تفتقر إلى بيانات المخرج"
                 ],
                 impact: [
-                    "تقديم رؤى حول توزيع نوع المحتوى",
-                    "إظهار أنماط إنتاج المحتوى الإقليمية",
-                    "تمكين تحليل المخرجين والممثلين",
-                    "دعم استراتيجية المحتوى القائمة على النوع"
+                    "تصدّرت الولايات المتحدة والهند والمملكة المتحدة عدد الأعمال المنتجة في هذه المكتبة.",
+                    "كان التصنيف العمري TV-MA الأكثر شيوعًا في العينة."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/Netflix-SQL-Project",
@@ -1052,8 +909,8 @@ const projectsData = {
             {
                 id: "11",
                 title: "تحليل تناقص العملاء في شركة الاتصالات",
-                description: "لوحة قياس في Excel تحلل تناقص العملاء في شركة اتصالات افتراضية باستخدام البيانات السلوكية، والديموغرافية، والتعاقدية، وتقدم رؤى تنفيذية وتصورات.",
-                longDescription: "هذا لوحة قياس في Excel يحلل تناقص العملاء لشركة اتصالات افتراضية باستخدام تقنيات متقدمة في Excel. يتضمن جداول محورية تفاعلية، وفواصل، وتنسيق مشروط، وتصورات شاملة لتوفير رؤى تنفيذية جاهزة حول معدلات التناقص، وتحليل الفئة العمرية، وتقييم المخاطر التعاقدية.",
+                description: "تحليل شرائح العملاء الأكثر إلغاءً للاشتراك لدى شركة اتصالات افتراضية باستخدام Excel.",
+                longDescription: "استخدمت الجداول المحورية لمقارنة معدلات إلغاء الاشتراك في 6,687 حسابًا. يعرض الملف عدد العملاء في كل فئة عمرية ونسبة المغادرين منها إلى جانب مدة العقد وحجم الاستهلاك وأسباب الإلغاء.",
                 image: customerChurnWallpaper,
                 screenshots: [
                     customerChurnSc1,
@@ -1064,18 +921,13 @@ const projectsData = {
                 categoryIcon: excelIcon,
                 technologies: ["Excel", "جداول محورية", "فواصل", "تنسيق مشروط"],
                 features: [
-                    "لوحة قياس تفاعلية مع فواصل",
-                    "تحليل متقدم باستخدام جداول محورية",
-                    "خرائط حرارية حسب الولاية",
-                    "تحليل الفئة العمرية",
-                    "تقييم مخاطر العقود",
-                    "تحليل أنماط استخدام البيانات"
+                    "نسبة الإلغاء حسب مدة العقد وفترة الاشتراك",
+                    "مقارنة الولايات باستخدام التنسيق الشرطي",
+                    "تفصيل عروض المنافسين التي ذكرها العملاء عند المغادرة"
                 ],
                 impact: [
-                    "تحديد أنواع العقود عالية المخاطر",
-                    "إظهار أنماط التناقص حسب الفئة العمرية",
-                    "تقديم رؤى على مستوى الولاية حول المخاطر",
-                    "تمكين قرارات أعمال مستندة إلى البيانات"
+                    "ألغى 1,796 عميلًا اشتراكهم، أي 26.86% من إجمالي العملاء.",
+                    "بلغت نسبة الإلغاء 38.22% بين كبار السن مقابل 23% لمن تقل أعمارهم عن 30 عامًا."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/Customer-Churn-Excel-Project",
@@ -1083,8 +935,8 @@ const projectsData = {
             {
                 id: "12",
                 title: "لوحة قياس مشتري الدراجات",
-                description: "لوحة قياس في Excel تحلل ديموغرافية مشتري الدراجات المحتملين وسلوك الشراء، وتقدم رؤى حول الدخل، العمر، وأنماط التنقل.",
-                longDescription: "هذا لوحة قياس في Excel يحلل ديموغرافية مشتري الدراجات المحتملين وسلوكهم باستخدام تقنيات متقدمة في Excel. يتضمن جداول محورية تفاعلية، وفواصل، وتصورات شاملة لتوفير رؤى حول قرارات الشراء على أساس الدخل، العمر، الجنس، التعليم، ومسافة التنقل.",
+                description: "ما الذي يميّز مشتري الدراجات عن بقية المشاركين في عيّنة من ألف شخص؟",
+                longDescription: "استخدمت الجداول المحورية في Excel لمقارنة من اشتروا دراجة بمن لم يشتروا حسب الدخل والعمر ومسافة التنقل. ويمكن تضييق نطاق المقارنة حسب المنطقة والتعليم والحالة الاجتماعية.",
                 image: bikesExcelWallpaper,
                 screenshots: [
                     bikesExcelSc1,
@@ -1096,18 +948,13 @@ const projectsData = {
                 categoryIcon: excelIcon,
                 technologies: ["Excel", "جداول محورية", "فواصل", "تنسيق مشروط"],
                 features: [
-                    "لوحة قياس تفاعلية مع فواصل متعددة",
-                    "تحليل متقدم للبيانات",
-                    "تحليل الدخل مقابل الشراء",
-                    "تحليل العمر وأنماط التنقل",
-                    "تقسيم السوق على أساس المهنة",
-                    "مقارنة الشراء على مستوى المنطقة"
+                    "متوسط الدخل حسب الجنس وقرار الشراء",
+                    "عدد المشتريات حسب العمر والفئة العمرية",
+                    "تجميع مسافات التنقل ضمن فئات بالأميال"
                 ],
                 impact: [
-                    "تحديد حدود الدخل الرئيسية للشراء",
-                    "إظهار أنماط الشراء حسب الفئة العمرية",
-                    "تقديم رؤى حول تأثير التنقل",
-                    "تمكين استراتيجيات تسويق مستهدفة"
+                    "من بين ألف مشارك في العيّنة، اشترى 481 شخصًا دراجة.",
+                    "استحوذت الفئة متوسطة العمر على 375 عملية شراء من أصل 481."
                 ],
                 completionDate: "مايو 2025",
                 githubUrl: "https://github.com/shareef99997/Bike-Buyers-Excel-Dashboard",
@@ -1115,8 +962,8 @@ const projectsData = {
             {
                 id: "13",
                 title: "تطبيق سمسار - سوق الخدمات المنزلية",
-                description: "تطبيق موبايل مبني على Flutter يربط المستخدمين مع مقدمي خدمات مؤهلين للخدمات المنزلية مثل الرعاية المنزلية، والصيانة، والكهرباء، والسباكة، وتصفيف الشعر.",
-                longDescription: "سمسار هو تطبيق موبايل مبني على Flutter يعمل كسوق للخدمات المنزلية. يمكن للمستخدمين تصفح وحجز خدمات مختلفة مثل الرعاية المنزلية، والصيانة، والكهرباء، والسباكة، وتصفيف الشعر. التطبيق يوفر عملية حجز مبسطة، وتتبع الطلبات، وتحديثات الحالة.",
+                description: "تطبيق لحجز الخدمات المنزلية يتيح اختيار مقدم الخدمة وتحديد الموعد ومتابعة الطلب.",
+                longDescription: "طوّرت تجربة الحجز في Flutter لتجمع بين مواعيد مقدمي الخدمات وموقع الزيارة. يختار العميل مقدم الخدمة ويحدّد العنوان على الخريطة، ثم يتابع حالة الحجز بعد الدفع.",
                 image: semsarWallpaper,
                 screenshots: [
                     semsarSc1,
@@ -1131,20 +978,13 @@ const projectsData = {
                 categoryIcon: flutterIcon,
                 technologies: ["Flutter", "Dart", "Firebase", "Google Maps API"],
                 features: [
-                    "تصفح فئات الخدمات",
-                    "اختيار مقدمي الخدمات",
-                    "جدولة التاريخ والوقت",
-                    "تحديد الموقع",
-                    "تتبع الطلبات وتحديثات الحالة",
-                    "تكامل الدفع",
-                    "إدارة الملف الشخصي",
-                    "التحقق الآمن من المستخدمين",
+                    "خدمات منزلية وصيانة وعناية شخصية",
+                    "تقييمات مقدمي الخدمات وجدولة المواعيد",
+                    "حسابات عبر Firebase واختيار الموقع عبر خرائط Google"
                 ],
                 impact: [
-                    "تحسين عملية حجز الخدمات",
-                    "تتبع الطلبات في الوقت الفعلي",
-                    "واجهة مستخدم سهلة الاستخدام",
-                    "إدارة مقدمي الخدمات"
+                    "يستطيع العميل مقارنة مقدمي الخدمات المتاحين في اليوم الذي يختاره قبل إتمام الحجز.",
+                    "تجمع شاشة الطلب بين تفاصيل الموعد وحالة الحجز الحالية."
                 ],
                 completionDate: "مارس 2023",
                 githubUrl: "https://github.com/shareef99997/SEMSAR",
@@ -1152,8 +992,8 @@ const projectsData = {
             {
                 id: "14",
                 title: "تطبيق Drip-Store - متجر إلكتروني",
-                description: "تطبيق إلكتروني شامل مبني على Flutter يقدم مجموعة واسعة من المنتجات بما في ذلك الملابس، والأثاث، والمزيد، مع ميزات تسوق متقدمة وإدارة المستخدمين.",
-                longDescription: "Drip-Store هو تطبيق إلكتروني متكامل مبني على Flutter يتيح للمستخدمين تصفح وشراء مجموعة متنوعة من المنتجات عبر فئات متعددة. التطبيق يشمل ميزات تسوق متقدمة مثل إدارة السلة المتعددة، وقائمة الأمنيات، وإدارة الموقع، وإدارة الملف الشخصي الشاملة.",
+                description: "متجر على الجوال يتيح البحث عن المنتجات وشراءها ومتابعة توصيل الطلبات.",
+                longDescription: "طوّرت واجهات التسوق في Flutter لتمكين المستخدم من البحث في المنتجات وحفظ المفضّل منها وجمع عدة أصناف في سلّة واحدة. واستخدمت Firebase لإدارة الحسابات وخرائط Google لتحديد مواقع التوصيل.",
                 image: dripStoreWallpaper,
                 screenshots: [
                     dripStoreSc1,
@@ -1167,24 +1007,13 @@ const projectsData = {
                 categoryIcon: flutterIcon,
                 technologies: ["Flutter", "Dart", "Firebase", "Google Maps API"],
                 features: [
-                    "تصفح المنتجات المتعددة الفئات",
-                    "إدارة السلة المتعددة",
-                    "وظيفة قائمة الأمنيات",
-                    "إدارة الموقع المحفوظ",
-                    "خيارات دفع متعددة",
-                    "تتبع الطلبات وتحريرها",
-                    "التحقق من المستخدمين المتقدم",
-                    "تكامل تسجيل الدخول عبر وسائل التواصل الاجتماعي",
-                    "إدارة الملف الشخصي",
-                    "سجل الطلبات"
+                    "تصفّح المنتجات والعلامات التجارية وحفظ المفضلة",
+                    "تعديل السلّة وإتمام الشراء بعدة وسائل دفع",
+                    "تسجيل الدخول بحسابات التواصل الاجتماعي والعناوين المحفوظة وسجل الطلبات"
                 ],
                 impact: [
-                    "تجربة تسوق سلسة ومريحة",
-                    "تحسين التفاعل مع المستخدمين",
-                    "معالجة الدفع الآمنة",
-                    "تسليم مبني على الموقع",
-                    "تكامل مع وسائل التواصل الاجتماعي",
-                    "واجهة مستخدم سهلة الاستخدام"
+                    "يمكن للعميل استخدام عنوان توصيل محفوظ عند الشراء مرة أخرى.",
+                    "يستطيع العميل الرجوع إلى طلباته لمتابعة حالتها أو تعديل تفاصيلها."
                 ],
                 completionDate: "يناير 2024",
                 githubUrl: "https://github.com/shareef99997/drip",
@@ -1192,8 +1021,8 @@ const projectsData = {
             {
                 id: "15",
                 title: "26 Ideas - وكالة التسويق الرقمي",
-                description: "موقع وكالة تسويق رقمية مبني على React يعرض خدمات التسويق الرقمي مع تصميم متجاوب وتحسين محركات البحث.",
-                longDescription: "الموقع الرسمي لـ 26 Ideas، وكالة تسويق رقمي رائدة في المملكة العربية السعودية. تم بناء الموقع باستخدام React ويتضمن تصميماً عصرياً مع تحركات سلسة، أداء محسّن، وتحسينات محركات البحث. يتضمن الموقع أقساماً لعرض الخدمات، ثقافة الشركة، وشهادات العملاء.",
+                description: "موقع متعدد اللغات يعرض الخدمات التقنية والمنتجات والمقالات لوكالة سعودية.",
+                longDescription: "طوّرت صفحات متجاوبة لوكالة 26 Ideas باستخدام React مع دعم التصفّح بالعربية من اليمين إلى اليسار. نظّمت المحتوى ليجد العميل الخدمات والمنتجات والمقالات ومعلومات الشركة قبل التواصل مع الفريق.",
                 image: ideasWallpaper,
                 screenshots: [
                     ideasSc1,
@@ -1206,22 +1035,13 @@ const projectsData = {
                 categoryIcon: reactIcon,
                 technologies: ["React", "SEO"],
                 features: [
-                    "تصميم متجاوب مع تحركات سلسة",
-                    "تحسين محركات البحث وعلامات التبويب",
-                    "واجهة مستخدم حديثة مع عناصر تفاعلية",
-                    "دعم متعدد اللغات",
-                    "نموذج تواصل متكامل",
-                    "قسم المدونة مع تصنيفات",
-                    "تحسين الأداء",
-                    "تكامل وسائل التواصل الاجتماعي"
+                    "التبديل بين اللغات ودعم اتجاه الكتابة بالعربية",
+                    "تصنيف مقالات المدونة وإعداد بيانات الصفحات لمحركات البحث",
+                    "نموذج تواصل ورابط مباشر إلى واتساب"
                 ],
                 impact: [
-                    "زيادة التفاعل مع المستخدمين باستخدام الحركات",
-                    "تحسين ترتيب محركات البحث",
-                    "تمثيل احترافي للشركة",
-                    "إدارة محتوى سهلة",
-                    "تصميم عصري واحترافي",
-                    "واجهة متجاوبة"
+                    "يمكن للعملاء تصفّح الخدمات ومراسلة الفريق من الموقع مباشرة.",
+                    "للباحثين عن عمل مسار مستقل للوصول إلى قسم التوظيف."
                 ],
                 completionDate: "يونيو 2024",
                 githubUrl: "https://github.com/shareef99997/26-ideas",
@@ -1229,9 +1049,9 @@ const projectsData = {
             },
             {
                 id: "16",
-                title: "House Idea - تسويق العقارات",
-                description: "موقع تسويق عقاري مبني على React يعرض الممتلكات بشكل تفاعلي مع تصميم عصري وحركات سلسة.",
-                longDescription: "الموقع الرسمي لـ House Idea Real Estate، وكالة تسويق عقاري رائدة. تم بناء الموقع باستخدام React ويتضمن تصميماً مذهلاً مع تحركات سلسة، عرض تفاعلي للممتلكات، وخدمات تسويقية شاملة. يتضمن الموقع أقساماً لعرض المشاريع، خبرات الشركة، وشهادات العملاء.",
+                title: "فكرة منزل للتسويق العقاري",
+                description: "موقع بالعربية والإنجليزية لعرض المشاريع العقارية لشركة تسويق سعودية.",
+                longDescription: "طوّرت موقع فكرة منزل العقارية باستخدام React وربطت معرض المشاريع بخدمات الشركة. وأتحت للمشترين المحتملين تسجيل اهتمامهم والتواصل مع الفريق أثناء تصفّح العقارات.",
                 image: realEstateWallpaper,
                 screenshots: [
                     realEstateSc1,
@@ -1243,19 +1063,13 @@ const projectsData = {
                 categoryIcon: reactIcon,
                 technologies: ["React","SEO"],
                 features: [
-                    "عرض تفاعلي للممتلكات",
-                    "حركات تمرير سلسة",
-                    "معرض المشاريع مع مرشحات",
-                    "نموذج تواصل متكامل",
-
+                    "معرض مشاريع متجاوب مع خيارات للتصفية",
+                    "تصفّح بالعربية والإنجليزية",
+                    "نموذج تسجيل اهتمام وتواصل عبر واتساب"
                 ],
                 impact: [
-                    "تحسين عرض الممتلكات",
-                    "زيادة التفاعل مع المستخدمين",
-                    "تمثيل احترافي للشركة",
-                    "سهولة اكتشاف الممتلكات",
-                    "تصميم عصري وغامق",
-                    "واجهة متجاوبة"
+                    "يستطيع الزائر حصر المعرض في المشاريع التي تناسبه وتسجيل اهتمامه بها.",
+                    "تظلّ خيارات اللغة وبيانات التواصل متاحة في ترويسة الصفحات."
                 ],
                 completionDate: "يوليو 2024",
                 githubUrl: "https://github.com/shareef99997/house-idea",
@@ -1268,4 +1082,4 @@ const projectsData = {
 export const useProjectsData = () => {
     const { language } = useLanguage();
     return projectsData[language] as { categories: { name: string; icon: string }[]; projects: Project[] };
-}; 
+};
